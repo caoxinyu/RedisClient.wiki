@@ -2,5 +2,5 @@ Welcome to the RedisClient wiki!
 
 Todo list
 * support binary value import and export
-* refactoring main GUI widget to use in dialog
+* refactoring main GUI widget to reuse in dialog
 * support publish/subscribe
