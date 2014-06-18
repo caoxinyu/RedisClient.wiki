@@ -5,3 +5,4 @@ Todo list
 * refactoring main GUI widget to reuse in dialog
 * support publish/subscribe
 * renew favorite when rename key
+* handle big data in redis server
