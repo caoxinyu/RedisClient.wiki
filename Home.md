@@ -6,3 +6,4 @@ Todo list
 * support publish/subscribe
 * renew favorite when rename key
 * handle big data in redis server
+* support multi selection
