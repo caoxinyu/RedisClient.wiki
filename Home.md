@@ -7,3 +7,6 @@ Todo list
 * renew favorite when rename key or delete key
 * handle big data in redis server
 * support multi selection
+* can view data in flat or hierarchy
+* support multi language
+* can edit data in table when new data
