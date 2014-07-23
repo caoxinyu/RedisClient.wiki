@@ -10,3 +10,5 @@ Todo list
 * can view data in flat or hierarchy
 * support multi language
 * can edit data in table when new data
+* add operation for different data type: String, Hash, List, Set, ZSet
+
