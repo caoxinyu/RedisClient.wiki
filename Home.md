@@ -5,10 +5,10 @@ Todo list
 * refactoring main GUI widget to reuse in dialog
 * support publish/subscribe
 * renew favorite when rename key or delete key
-* handle big data in redis server
-* support multi selection
-* can view data in flat or hierarchy
-* support multi language
-* can edit data in table when new data
+* handle big data in redis server, done
+* support multi selection, done
+* can view data in flat or hierarchy, done
+* support multi language, done
+* can edit data in table when new data, done
 * add operation for different data type: String, Hash, List, Set, ZSet, for example, add operation: diff, intersect for Set
 
