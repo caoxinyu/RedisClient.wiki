@@ -11,4 +11,5 @@ Todo list
 * support multi language, done
 * can edit data in table when new data, done
 * add operation for different data type: String, Hash, List, Set, ZSet, for example, add operation: diff, intersect for Set
+* add tab for data script
 
