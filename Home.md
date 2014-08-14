@@ -12,5 +12,5 @@ Todo list
 * can edit data in table when new data, done
 * add operation for different data type: String, Hash, List, Set, ZSet, for example, add operation: diff, intersect for Set
 * add tab for data script
-* prompt redis server don't support this function when system use some API which only support in higher version of redis server.
+* prompt redis server don't support this function when system use some API which only support in higher version of redis server. done
 
